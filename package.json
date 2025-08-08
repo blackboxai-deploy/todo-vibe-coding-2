@@ -4,7 +4,7 @@
   "private": true,
   "description": "Minimal Todo List App with vanilla JS and a static server.",
   "scripts": {
-    "start": "node server.js"
+    "start": "node init && node server.js"
   },
   "engines": {
     "node": ">=18"
